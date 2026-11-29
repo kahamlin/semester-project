@@ -119,4 +119,91 @@ rsvpButtons.forEach(function(button) {
     });
 });
 
+//collab interest button
+const interestButtons = document.querySelectorAll(".interest-btn");
 
+interestButtons.forEach(button => {
+
+    button.addEventListener("click", function() {
+
+        if (button.textContent.trim() === "I'm Interested") {
+            button.textContent = "Interest Selected";
+        } else {
+            button.textContent = "I'm Interested";
+        }
+
+    });
+
+});
+
+//collab request form
+const collabForm = document.querySelector("#collabForm");
+const yourOrg = document.querySelector("#yourOrg");
+const partnerOrg = document.querySelector("#partnerOrg");
+const collabMessage = document.querySelector("#collabMessage");
+
+if (collabForm) {
+
+    collabForm.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (yourOrg.value === partnerOrg.value) {
+            collabMessage.textContent = "Select two different organizations.";
+        } else {
+            collabMessage.textContent = "Collaboration form completed!";
+            collabForm.reset();
+        }
+
+    });
+
+}
+
+//Holiday API
+const holidayForm = document.querySelector("#holidayForm");
+const year = document.querySelector("#year");
+const holidayMessage = document.querySelector("#holidayMessage");
+const holidayResults = document.querySelector("#holidayResults");
+
+if (holidayForm) {
+
+    holidayForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const selectedYear = year.value;
+
+        const url = "https://date.nager.at/api/v3/PublicHolidays/"
+            + selectedYear + "/US";
+
+        holidayMessage.textContent = "Loading...";
+        holidayResults.textContent = "";
+
+        fetch(url)
+            .then(response => response.json())
+            .then(data => {
+
+                console.log(data);
+
+                holidayMessage.textContent = "Public Holidays - " + selectedYear;
+
+                data.forEach(function(holiday) {
+
+                 const item = document.createElement("li");
+                item.textContent = holiday.localName + " - " + holiday.date;
+                holidayResults.appendChild(item);
+
+        });
+
+            })
+
+            .catch(error => {
+
+                console.error(error);
+
+                holidayMessage.textContent = "Unable to load holidays.";
+
+            });
+
+    });
+
+}

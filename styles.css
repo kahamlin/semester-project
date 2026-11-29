@@ -216,28 +216,6 @@ body {
     background-color: #2877d4;
 }
 
-/* Responsive design */
-
-/* Phones */
-@media (max-width: 600px) {
-    .organizations {
-        grid-template-columns: 1fr;
-    }
-
-    .nav-links {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .page-header h1 {
-        font-size: 28px;
-    }
-
-    .card2 {
-        padding: 15px;
-    }
-}
-
 .home-events {
     display: grid;
     padding: 20px;
@@ -325,3 +303,79 @@ body {
     text-align: center;
     color: #073675;
 }
+
+/* Collaborations Page */
+
+.collaborations {
+    padding: 30px 5%;
+}
+
+.collab-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.collab-card {
+    background-color: white;
+    border: 1px solid #dce5f2;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.collab-card h3 {
+    color: #073675;
+    font-family: Georgia;
+}
+
+.collab-request, .holiday-planner {
+    background-color: #eaf3fc;
+    padding: 30px;
+    margin: 20px 5%;
+    border-radius: 10px;
+}
+
+#collabForm, #holidayForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#collabForm input, #collabForm select, #collabForm textarea, #holidayForm select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.interest-btn, #collabForm button, #holidayForm button {
+    background-color: #073675;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+#holidayResults {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+     padding: 10px;
+    font-size: 16px;
+    font-family: Arial;
+}
+
+.holiday-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.holiday-card h3 {
+    color: #073675;
+}
+

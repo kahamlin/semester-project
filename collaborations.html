@@ -1,8 +1,9 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Events</title>
+        <title>Collaborations</title>
         <link rel="stylesheet" href="styles.css">
+        <script src="script.js" defer></script>
     </head>
     <body>
         <nav class ="navbar">
@@ -17,7 +18,173 @@
         <header class="page-header">
             <h1>Collaborations</h1>
             <p>Find and connect with other Greek organizations on campus to create group events.</p>
+            
         </header>
-        <script src="script.js"></script>
+        
+
+        <section class="collaborations">
+
+        <h2>Collaboration Opportunities</h2>
+
+        <div class="collab-container">
+
+            <div class="collab-card">
+
+                <h3>Community Service</h3>
+
+                <h4>Zeta Phi Beta Sorority, Inc.</h4>
+
+                <p>Partner with us for an upcoming
+                    community service project.</p>
+
+                <button class="interest-btn"> I'm Interested </button>
+
+            </div>
+
+            <div class="collab-card">
+
+                <h3>Campus Social</h3>
+
+                <h4>Phi Beta Sigma Fraternity, Inc.</h4>
+
+                <p>Looking for organizations to
+                    co-host a campus social.</p>
+
+                <button class="interest-btn"> I'm Interested </button>
+
+            </div>
+
+            <div class="collab-card">
+
+                <h3>Academic Workshop</h3>
+
+                <h4>Alpha Kappa Alpha Sorority, Inc.</h4>
+
+                <p>Collaborate on an academic
+                    success workshop.</p>
+
+                <button class="interest-btn"> I'm Interested </button>
+
+            </div>
+
+            <div class="collab-card">
+
+                <h3>Fundraising Event</h3>
+
+                <h4>Delta Sigma Theta Sorority, Inc.</h4>
+
+                <p>Partner with us to raise money
+                    for a meaningful cause.</p>
+
+                <button class="interest-btn"> I'm Interested </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="collab-request">
+
+        <h2>Request a Collaboration</h2>
+
+        <p>Have an idea? Connect with another organization.</p>
+
+        <form id="collabForm">
+
+            <label for="yourOrg">Your Organization</label>
+
+            <select id="yourOrg" required>
+
+                <option value="">Select Organization</option>
+                <option>Alpha Phi Alpha</option>
+                <option>Alpha Kappa Alpha</option>
+                <option>Kappa Alpha Psi</option>
+                <option>Omega Psi Phi</option>
+                <option>Delta Sigma Theta</option>
+                <option>Phi Beta Sigma</option>
+                <option>Zeta Phi Beta</option>
+                <option>Sigma Gamma Rho</option>
+                <option>Iota Phi Theta</option>
+
+            </select>
+
+            <label for="partnerOrg"> Organization to Collaborate With</label>
+            <select id="partnerOrg" required>
+                <option value="">Select Organization</option>
+                <option>Alpha Phi Alpha</option>
+                <option>Alpha Kappa Alpha</option>
+                <option>Kappa Alpha Psi</option>
+                <option>Omega Psi Phi</option>
+                <option>Delta Sigma Theta</option>
+                <option>Phi Beta Sigma</option>
+                <option>Zeta Phi Beta</option>
+                <option>Sigma Gamma Rho</option>
+                <option>Iota Phi Theta</option>
+            </select>
+
+            <label for="collabType"> Collaboration Type</label>
+
+            <select id="collabType" required>
+                <option value="">Select Type</option>
+                <option>Community Service</option>
+                <option>Social Event</option>
+                <option>Fundraiser</option>
+                <option>Educational Workshop</option>
+                <option>Other</option>
+            </select>
+
+            <label for="collabDate">Proposed Event Date</label>
+
+            <input type="date" id="collabDate" required>
+
+            <label for="collabIdea">Describe Your Idea</label>
+
+            <textarea id="collabIdea" rows="5"
+                placeholder="Tell us about your collaboration idea..."
+                required></textarea>
+
+            <button type="submit">Submit Request</button>
+
+        </form>
+
+        <p id="collabMessage"></p>
+
+    </section>
+
+
+
+    <section class="holiday-planner">
+
+        <h2>Holiday Event Planner</h2>
+
+        <p>Explore upcoming holidays to inspire your next collaboration.</p>
+
+        <form id="holidayForm">
+
+    <label for="year">Select Year:</label>
+
+    <select id="year" required>
+        <option value="">Select Year</option>
+        <option value="2026">2026</option>
+        <option value="2027">2027</option>
+        <option value="2028">2028</option>
+        <option value="2029">2029</option>
+        <option value="2030">2030</option>
+    </select>
+
+    <button type="submit">Find Holidays</button>
+
+</form>
+
+<div class="holiday-card">
+    <h3 id="holidayMessage"></h3>
+    <ul id="holidayResults"></ul>
+</div>
+
+    </section>
+
     </body>     
 </html>
