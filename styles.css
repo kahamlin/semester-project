@@ -518,3 +518,48 @@ body {
 .about-details {
     grid-template-columns: 1fr;
 }
+
+/* aka profile */
+
+.aka-page {
+    background-color: #f5f7fb;
+}
+
+.aka-page .org-header {
+    background-color: #F2A7B5;
+    color: #245C36;
+}
+
+.aka-page .org-header button {
+    background-color: #245C36;
+    color: white;
+}
+
+.aka-page .about-section,
+.aka-page .about-details h3,
+.aka-page .faq-btn,
+.aka-page .profile-bottom a {
+    color: #245C36;
+}
+
+.aka-page .principle-container div {
+    background-color: #FCE4EC;
+    color: #245C36;
+}
+
+.aka-page .profile-bottom {
+    background-color: #FCE4EC;
+}
+
+.aka-page .rsvp-btn {
+    background-color: #245C36;
+    color: white;
+}
+
+.aka-page h2,
+.aka-page h3,
+.aka-page .event-card p,
+.aka-page .faq-card p,
+.aka-page .faq-card a {
+    color: #245C36;
+}
