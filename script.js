@@ -25,6 +25,8 @@ function viewEvents(){
 }
 
 // Search and filter functionality for orgs
+// Search and filter functionality for orgs
+
 const searchInput = document.querySelector("#orgSearch");
 const searchMessage = document.querySelector("#searchMessage");
 const organizations = document.querySelectorAll(".card2");
@@ -33,23 +35,27 @@ const filterButtons = document.querySelectorAll(".filter-btn");
 let currentFilter = "all";
 
 function filterOrganizations() {
+
     const searchText = searchInput.value.toLowerCase();
     let found = 0;
 
     organizations.forEach(function(organization) {
+
         const name = organization.textContent.toLowerCase();
-        const category = organization.dataset.category || "";
+        const category = organization.dataset.category;
 
-        const matchesSearch = name.includes(searchText);
-        const matchesCategory = currentFilter === "all" ||
-                                category.includes(currentFilter);
+        if (name.includes(searchText) &&
+            (currentFilter === "all" || category.includes(currentFilter))) {
 
-        if (matchesSearch && matchesCategory) {
             organization.style.display = "flex";
             found++;
+
         } else {
+
             organization.style.display = "none";
+
         }
+
     });
 
     if (found > 0) {
@@ -57,25 +63,31 @@ function filterOrganizations() {
     } else {
         searchMessage.textContent = "No organizations found.";
     }
+
 }
 
 if (searchInput) {
+
     searchInput.addEventListener("input", filterOrganizations);
 
     filterButtons.forEach(function(button) {
+
         button.addEventListener("click", function() {
+
             currentFilter = button.dataset.filter;
 
-            filterButtons.forEach(function(btn) {
-                btn.classList.remove("active");
-            });
+            document.querySelector(".filter-btn.active").classList.remove("active");
 
             button.classList.add("active");
+
             filterOrganizations();
+
         });
+
     });
 
     filterOrganizations();
+
 }
 
 // Search functionality for events
@@ -207,3 +219,38 @@ if (holidayForm) {
     });
 
 }
+
+// Follow Chapter Button
+const followBtn = document.querySelector("#followBtn");
+
+if (followBtn) {
+
+    followBtn.addEventListener("click", function() {
+
+        if (followBtn.textContent === "Follow Chapter") {
+
+            followBtn.textContent = "Following";
+
+        } else {
+
+            followBtn.textContent = "Follow Chapter";
+
+        }
+
+    });
+
+}
+
+// Contact Chapter Button
+
+const contactBtn = document.querySelector("#contactBtn");
+
+
+    contactBtn.addEventListener("click", function() {
+
+        alert("Chapter contact information coming soon!");
+
+    });
+
+
+

@@ -379,3 +379,142 @@ body {
     color: #073675;
 }
 
+/* Organization Profile Page */
+
+.org-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 5%;
+    color: white;
+}
+
+.profile-logo {
+    width: 150px;
+    height: auto;
+}
+
+.org-header button {
+    background-color: white;
+    color: #0033a0;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* About Us */
+
+.about-section {
+    background-color: white;
+    padding: 30px;
+    margin: 20px 5%;
+    border-radius: 10px;
+}
+
+.about-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.about-details h3 {
+    color: #0033a0;
+}
+
+
+/* Our Principles */
+
+.principles {
+    padding: 20px 5%;
+}
+
+.principle-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.principle-container div {
+    background-color: #eaf3fc;
+    color: #0033a0;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+
+/* Upcoming Events */
+
+.org-events {
+    padding: 20px 5%;
+}
+
+.event-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* Frequently Asked Questions */
+
+.faq {
+    padding: 20px 5%;
+}
+
+.faq-card {
+    background-color: white;
+    border: 1px solid #dce5f2;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+.faq-btn {
+    background-color: white;
+    color: #0033a0;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: left;
+    width: 100%;
+    cursor: pointer;
+}
+
+.faq-card p {
+    display: none;
+}
+
+
+/* Connect With Us */
+
+.profile-bottom {
+    background-color: #eaf3fc;
+    padding: 30px;
+    margin: 20px 5%;
+    border-radius: 10px;
+}
+
+.profile-bottom a {
+    color: #0033a0;
+}
+
+.org-header {
+    flex-direction: column;
+    text-align: center;
+}
+
+.principle-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.event-container {
+    grid-template-columns: 1fr;
+}
+
+.about-details {
+    grid-template-columns: 1fr;
+}
