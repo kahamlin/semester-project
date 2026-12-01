@@ -391,7 +391,8 @@ body {
 
 .profile-logo {
     width: 150px;
-    height: auto;
+    height: 150px;
+    object-fit: contain;
 }
 
 .org-header button {
