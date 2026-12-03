@@ -377,6 +377,7 @@ body {
 
 .holiday-card h3 {
     color: #073675;
+    font-family: Georgia, serif;
 }
 
 /* Organization Profile Page */
@@ -387,6 +388,8 @@ body {
     gap: 30px;
     padding: 40px 5%;
     color: white;
+    font-family: Georgia, serif;
+
 }
 
 .profile-logo {
@@ -402,10 +405,11 @@ body {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    font-family: Georgia, serif;
 }
 
 
-/* About Us */
+/* Zeta About Us */
 
 .about-section {
     background-color: white;
@@ -422,10 +426,16 @@ body {
 
 .about-details h3 {
     color: #0033a0;
+    font-family: Georgia, serif;
+
+}
+
+.about-details p {
+    font-family: Georgia, serif;
 }
 
 
-/* Our Principles */
+/* Zeta Principles */
 
 .principles {
     padding: 20px 5%;
@@ -444,6 +454,7 @@ body {
     text-align: center;
     border-radius: 10px;
     font-weight: bold;
+    font-family: Georgia, serif;
 }
 
 
@@ -483,10 +494,13 @@ body {
     text-align: left;
     width: 100%;
     cursor: pointer;
+    font-family: Georgia, serif;
 }
 
 .faq-card p {
     display: none;
+    font-family: Georgia, serif;
+
 }
 
 
@@ -563,4 +577,107 @@ body {
 .aka-page .faq-card p,
 .aka-page .faq-card a {
     color: #245C36;
+    font-family: Georgia, serif;
+}
+
+/* delta Profile */
+
+.delta-page {
+    background-color: #f5f7fb;
+}
+
+.delta-page .org-header {
+    background-color: #B22222;
+    color: #FFFDD0;
+}
+
+.delta-page .org-header button {
+    background-color: #FFFDD0;
+    color: #B22222;
+}
+
+.delta-page h2,
+.delta-page h3,
+.delta-page .about-section,
+.delta-page .about-details h3,
+.delta-page .event-card p,
+.delta-page .faq-btn,
+.delta-page .faq-card p,
+.delta-page .faq-card a,
+.delta-page .profile-bottom a {
+    color: #B22222;
+    font-family: Georgia, serif;
+}
+
+.delta-page .org-header h3 {
+    color: #FFFDD0;
+}
+
+.delta-page .principle-container div {
+    background-color: #FFFDD0;
+    color: #B22222;
+}
+
+.delta-page .profile-bottom {
+    background-color: #FFFDD0;
+}
+
+.delta-page .rsvp-btn {
+    background-color: #B22222;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Alpha Profile */
+
+.alpha-page {
+    background-color: #f5f7fb;
+}
+
+.alpha-page .org-header {
+    background-color: #000000;
+    color: #CFB53B;
+}
+
+.alpha-page .org-header button {
+    background-color: #CFB53B;
+    color: black;
+}
+
+.alpha-page h2,
+.alpha-page h3,
+.alpha-page .about-section,
+.alpha-page .about-details h3,
+.alpha-page .event-card p,
+.alpha-page .faq-btn,
+.alpha-page .faq-card p,
+.alpha-page .faq-card a,
+.alpha-page .profile-bottom a {
+    color: black;
+    font-family: Georgia, serif;
+}
+
+.alpha-page .org-header h3 {
+    color: #CFB53B;
+}
+
+.alpha-page .principle-container div {
+    background-color: #CFB53B;
+    color: black;
+}
+
+.alpha-page .profile-bottom {
+    background-color: #F5EBCB;
+}
+
+.alpha-page .rsvp-btn {
+    background-color: black;
+    color: #CFB53B;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
 }

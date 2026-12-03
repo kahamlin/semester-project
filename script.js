@@ -13,6 +13,10 @@ function viewProfile(organization){
         window.location.href ="kappa.html";
     }else if(organization == "Iota Phi Theta"){
         window.location.href ="iota.html";
+    }else if(organization == "Omega Psi Phi"){
+        window.location.href ="omega.html";
+    }else if(organization == "Alpha Phi Alpha"){
+        window.location.href ="alpha.html";
     }
 }
 
