@@ -681,3 +681,57 @@ body {
     border-radius: 5px;
     cursor: pointer;
 }
+
+/* Iota Profile */
+
+.iota-page {
+    background-color: #f5f7fb;
+}
+
+.iota-page .org-header {
+    background-color: #4B3621;
+    color: #D4AF37;
+}
+
+.iota-page .org-header button {
+    background-color: #D4AF37;
+    color: #4B3621;
+}
+
+.iota-page h2,
+.iota-page h3,
+.iota-page .about-section,
+.iota-page .about-details h3,
+.iota-page .event-card p,
+.iota-page .faq-btn,
+.iota-page .faq-card p,
+.iota-page .faq-card a,
+.iota-page .profile-bottom a {
+    color: #4B3621;
+}
+
+.iota-page .org-header h3 {
+    color: #D4AF37;
+}
+
+.iota-principles {
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.iota-page .principle-container div {
+    background-color: #D4AF37;
+    color: #4B3621;
+}
+
+.iota-page .profile-bottom {
+    background-color: #F5EBCB;
+}
+
+.iota-page .rsvp-btn {
+    background-color: #4B3621;
+    color: #D4AF37;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
