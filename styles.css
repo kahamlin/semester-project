@@ -735,3 +735,57 @@ body {
     border-radius: 5px;
     cursor: pointer;
 }
+
+/* sgrho Profile */
+
+.sgrho-page {
+    background-color: #f5f7fb;
+}
+
+.sgrho-page .org-header {
+    background-color: #0033A0;
+    color: #FFD700;
+}
+
+.sgrho-page .org-header button {
+    background-color: #FFD700;
+    color: #0033A0;
+}
+
+.sgrho-page h2,
+.sgrho-page h3,
+.sgrho-page .about-section,
+.sgrho-page .about-details h3,
+.sgrho-page .event-card p,
+.sgrho-page .faq-btn,
+.sgrho-page .faq-card p,
+.sgrho-page .faq-card a,
+.sgrho-page .profile-bottom a {
+    color: #0033A0;
+}
+
+.sgrho-page .org-header h3 {
+    color: #FFD700;
+}
+
+.sgrho-principles {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.sgrho-page .principle-container div {
+    background-color: #FFD700;
+    color: #0033A0;
+}
+
+.sgrho-page .profile-bottom {
+    background-color: #FFF4CC;
+}
+
+.sgrho-page .rsvp-btn {
+    background-color: #0033A0;
+    color: #FFD700;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
