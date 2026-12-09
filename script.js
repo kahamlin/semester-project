@@ -29,7 +29,7 @@ function viewEvents(){
 }
 
 // Search and filter functionality for orgs
-// Search and filter functionality for orgs
+
 
 const searchInput = document.querySelector("#orgSearch");
 const searchMessage = document.querySelector("#searchMessage");
@@ -224,37 +224,7 @@ if (holidayForm) {
 
 }
 
-// Follow Chapter Button
-const followBtn = document.querySelector("#followBtn");
 
-if (followBtn) {
-
-    followBtn.addEventListener("click", function() {
-
-        if (followBtn.textContent === "Follow Chapter") {
-
-            followBtn.textContent = "Following";
-
-        } else {
-
-            followBtn.textContent = "Follow Chapter";
-
-        }
-
-    });
-
-}
-
-// Contact Chapter Button
-
-const contactBtn = document.querySelector("#contactBtn");
-
-
-    contactBtn.addEventListener("click", function() {
-
-        alert("Chapter contact information coming soon!");
-
-    });
 
    // Frequently Asked Questions
 

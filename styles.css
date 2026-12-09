@@ -889,3 +889,121 @@ body {
     border-radius: 5px;
     cursor: pointer;
 }
+
+/* Responsive Design */
+
+/* laptops and tablets */
+
+@media (max-width: 1024px) {
+
+    .card-container,
+    .organizations,
+    .home-events,
+    .principle-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+    }
+
+    .home-header {
+        gap: 20px;
+    }
+
+    .profile-logo {
+        width: 120px;
+        height: 120px;
+    }
+
+}
+
+/* phones */
+
+@media (max-width: 600px) {
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .home-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-header img {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .organizations,
+    .home-events,
+    .collab-container,
+    .event-container,
+    .about-details {
+        grid-template-columns: 1fr;
+    }
+
+    .filters {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .event {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .event-date {
+        width: 80px;
+    }
+
+    .event .rsvp-btn {
+        width: 100%;
+    }
+
+    .org-header {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .profile-logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .principle-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collab-request,
+    .holiday-planner,
+    .about-section,
+    .profile-bottom {
+        padding: 15px;
+    }
+
+    #collabForm input,
+    #collabForm select,
+    #collabForm textarea,
+    #holidayForm select,
+    #orgSearch,
+    #eventSearch {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .org-header button,
+    .follow-btn {
+        margin: 5px;
+    }
+
+}
