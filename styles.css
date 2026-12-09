@@ -789,3 +789,103 @@ body {
     border-radius: 5px;
     cursor: pointer;
 }
+
+/* nupe Profile */
+
+.kappa-page {
+    background-color: #f5f7fb;
+}
+
+.kappa-page .org-header {
+    background-color: #990000;
+    color: #FFFDD0;
+}
+
+.kappa-page .org-header button {
+    background-color: #FFFDD0;
+    color: #990000;
+}
+
+.kappa-page h2,
+.kappa-page h3,
+.kappa-page .about-section,
+.kappa-page .about-details h3,
+.kappa-page .event-card p,
+.kappa-page .faq-btn,
+.kappa-page .faq-card p,
+.kappa-page .faq-card a,
+.kappa-page .profile-bottom a {
+    color: #990000;
+}
+
+.kappa-page .org-header h3 {
+    color: #FFFDD0;
+}
+
+.kappa-page .principle-container div {
+    background-color: #FFFDD0;
+    color: #990000;
+}
+
+.kappa-page .profile-bottom {
+    background-color: #FFFDD0;
+}
+
+.kappa-page .rsvp-btn {
+    background-color: #990000;
+    color: #FFFDD0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* que Profile */
+
+.omega-page {
+    background-color: #f5f7fb;
+}
+
+.omega-page .org-header {
+    background-color: #4B0082;
+    color: #CFB53B;
+}
+
+.omega-page .org-header button {
+    background-color: #CFB53B;
+    color: #4B0082;
+}
+
+.omega-page h2,
+.omega-page h3,
+.omega-page .about-section,
+.omega-page .about-details h3,
+.omega-page .event-card p,
+.omega-page .faq-btn,
+.omega-page .faq-card p,
+.omega-page .faq-card a,
+.omega-page .profile-bottom a {
+    color: #4B0082;
+}
+
+.omega-page .org-header h3 {
+    color: #CFB53B;
+}
+
+.omega-page .principle-container div {
+    background-color: #CFB53B;
+    color: #4B0082;
+}
+
+.omega-page .profile-bottom {
+    background-color: #F5EBCB;
+}
+
+.omega-page .rsvp-btn {
+    background-color: #4B0082;
+    color: #CFB53B;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
